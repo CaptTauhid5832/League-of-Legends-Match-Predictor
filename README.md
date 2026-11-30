@@ -1,4 +1,5 @@
 # League of Legends Match Predictor
+# Final Project IBM-Introduction to Neural Networks with PyTorch
 
 A logistic regression model built with PyTorch that predicts whether a League of Legends match will be won or lost from in-game player statistics.
 
